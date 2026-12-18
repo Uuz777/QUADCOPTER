@@ -1,6 +1,6 @@
 # QUADCOPTER 🛩️
 
-A 5-inch quadcopter flown by a **custom ESP32 flight controller** that I'm writing from scratch.
+A quadcopter on an F450 frame, flown by a **custom ESP32 flight controller** that I'm writing from scratch.
 
 > Status: 🚧 In progress (electronics bring-up)
 
@@ -15,13 +15,13 @@ A 5-inch quadcopter flown by a **custom ESP32 flight controller** that I'm writi
 ## Hardware
 | Part | Model | Notes |
 |---|---|---|
-| Frame | 5" quad frame (~220 mm wheelbase), TBD | Carbon or 3D printed |
+| Frame | F450 (450 mm) | Built-in power distribution board |
 | Flight controller | ESP32 dev board | |
 | IMU | MPU6050 (I²C) | Gyro + accelerometer |
-| Motors | TBD (4×, 2205–2306 class) | |
-| ESCs | TBD (4-in-1 or 4× single) | |
-| Propellers | 5" (4×) | |
-| Battery | TBD | |
+| Motors | 2212 920KV (4×) | |
+| ESCs | 30A (4×) | |
+| Propellers | 10×4.5 (4×) | |
+| Battery | 3S LiPo, 2200–5000 mAh | |
 | Radio / receiver | TBD | |
 
 Full list with prices: [hardware/parts-list.md](hardware/parts-list.md)
