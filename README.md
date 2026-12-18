@@ -1,6 +1,6 @@
 # QUADCOPTER 🛩️
 
-A VTOL drone built from a **Flightory Stallion** airframe, flown by a **custom ESP32 flight controller** that I'm writing from scratch.
+A 5-inch quadcopter flown by a **custom ESP32 flight controller** that I'm writing from scratch.
 
 > Status: 🚧 In progress (electronics bring-up)
 
@@ -15,11 +15,12 @@ A VTOL drone built from a **Flightory Stallion** airframe, flown by a **custom E
 ## Hardware
 | Part | Model | Notes |
 |---|---|---|
-| Airframe | Flightory Stallion (VTOL) | 3D printed parts |
+| Frame | 5" quad frame (~220 mm wheelbase), TBD | Carbon or 3D printed |
 | Flight controller | ESP32 dev board | |
 | IMU | MPU6050 (I²C) | Gyro + accelerometer |
-| Motors | TBD | |
-| ESCs | TBD | |
+| Motors | TBD (4×, 2205–2306 class) | |
+| ESCs | TBD (4-in-1 or 4× single) | |
+| Propellers | 5" (4×) | |
 | Battery | TBD | |
 | Radio / receiver | TBD | |
 
@@ -41,7 +42,7 @@ Located in [`firmware/`](firmware/). Built with PlatformIO.
 - [ ] Read raw IMU data
 - [ ] Complementary filter for attitude
 - [ ] PID loop on test rig
-- [ ] Motor mixing (VTOL transition)
+- [ ] Quad X motor mixing
 - [ ] Receiver input
 - [ ] First tethered flight
 

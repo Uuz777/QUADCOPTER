@@ -4,4 +4,4 @@ Write an entry each time you work on the drone: what you did, what broke, how yo
 
 ## 2026-12-18
 - Created this repo to document the build.
-- Switched from my own SolidWorks frame to the Flightory Stallion airframe.
+- Decided on a standard 5" quadcopter frame (4 props) so the ESP32 firmware stays focused on PID and motor mixing.
