@@ -5,9 +5,9 @@
 | Frame | HAWK'S WORK F450 frame kit (Soldered Version) | 1 | A$45.99 + A$4 delivery | [Amazon AU](https://www.amazon.com.au/dp/B09YQ4TM88) | Built-in PDB, landing gear |
 | Flight controller | ELEGOO ESP-WROOM-32 dev board, USB-C, CP2102 (3-pack, model EL-SM-012) | 1 (+2 spares) | A$35.99 / 3 | [Amazon AU](https://www.amazon.com.au/dp/B0D8T53CQ5) | Free delivery |
 | IMU | YUEHISY MPU-6050 (GY-521), 21×16 mm | 3 (1 + 2 spares) | A$9.93 each (A$29.79) | [Amazon AU](https://www.amazon.com.au/dp/B0H75BTFJN) | I²C, free delivery |
-| Motors | 2212 920KV | 4 | | | |
-| ESCs | 30A | 4 | | | |
-| Propellers | 10×4.5 | 4+ | | | Buy spares |
+| Motors | havcybin kit: 2212 920KV (2 CW + 2 CCW) | 4 | A$97.65 for motors + ESCs + props | [Amazon AU](https://www.amazon.com.au/dp/B0BW5H7Y8Q) | 3.5 mm bullet connectors pre-fitted |
+| ESCs | 30A (in motor kit) | 4 | incl. | [Amazon AU](https://www.amazon.com.au/dp/B0BW5H7Y8Q) | Built-in 5V BEC: use red wire from one ESC only |
+| Propellers | 1045 (in motor kit) + 1 spare set | 4 + 4 | incl. | [Amazon AU](https://www.amazon.com.au/dp/B0BW5H7Y8Q) | Spare set still to buy |
 | Battery | 3S LiPo 2200–5000 mAh | 1 | | | Plus a balance charger |
 | Radio / receiver | TBD | | | | |
 | **Total** | | | | | |
