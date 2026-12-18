@@ -1,2 +1,59 @@
-# QUADCOPTER
-Drone built from scratch: Flightory Stallion airframe, ESP32 flight controller with custom firmware, and MPU6050 IMU. Includes parts list, wiring, firmware, and build log.
+# QUADCOPTER 🛩️
+
+A VTOL drone built from a **Flightory Stallion** airframe, flown by a **custom ESP32 flight controller** that I'm writing from scratch.
+
+> Status: 🚧 In progress (electronics bring-up)
+
+<!-- Add a photo: put it in docs/images/ and uncomment -->
+<!-- ![Drone photo](docs/images/drone.jpg) -->
+
+## Goals
+- Learn flight control end to end: sensors, filtering, PID, motor mixing
+- Write my own firmware instead of using Betaflight/ArduPilot
+- Document everything so others can learn from it
+
+## Hardware
+| Part | Model | Notes |
+|---|---|---|
+| Airframe | Flightory Stallion (VTOL) | 3D printed parts |
+| Flight controller | ESP32 dev board | |
+| IMU | MPU6050 (I²C) | Gyro + accelerometer |
+| Motors | TBD | |
+| ESCs | TBD | |
+| Battery | TBD | |
+| Radio / receiver | TBD | |
+
+Full list with prices: [hardware/parts-list.md](hardware/parts-list.md)
+
+## Wiring
+| MPU6050 | ESP32 |
+|---|---|
+| VCC | 3.3V |
+| GND | GND |
+| SDA | GPIO 21 |
+| SCL | GPIO 22 |
+
+Diagram: coming soon (save it as `hardware/wiring.png`)
+
+## Firmware
+Located in [`firmware/`](firmware/). Built with PlatformIO.
+
+- [ ] Read raw IMU data
+- [ ] Complementary filter for attitude
+- [ ] PID loop on test rig
+- [ ] Motor mixing (VTOL transition)
+- [ ] Receiver input
+- [ ] First tethered flight
+
+## Repo layout
+```
+firmware/   ESP32 source code
+hardware/   parts list, wiring, schematics
+docs/       build log, photos, notes
+```
+
+## Build log
+See [docs/build-log.md](docs/build-log.md) for progress, problems, and fixes.
+
+## License
+MIT
