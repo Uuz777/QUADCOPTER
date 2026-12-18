@@ -56,5 +56,7 @@ docs/       build log, photos, notes
 ## Build log
 See [docs/build-log.md](docs/build-log.md) for progress, problems, and fixes.
 
+Thrust and weight estimate: [docs/thrust-calculation.md](docs/thrust-calculation.md)
+
 ## License
 MIT
