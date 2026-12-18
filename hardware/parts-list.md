@@ -2,7 +2,7 @@
 
 | Part | Model | Qty | Price | Link | Notes |
 |---|---|---|---|---|---|
-| Frame | F450 frame kit with landing gear | 1 | | | Built-in PDB |
+| Frame | HAWK'S WORK F450 frame kit (Soldered Version) | 1 | A$45.99 + A$4 delivery | [Amazon AU](https://www.amazon.com.au/dp/B09YQ4TM88) | Built-in PDB, landing gear |
 | Flight controller | ESP32 dev board | 1 | | | |
 | IMU | MPU6050 | 1 | | | I²C |
 | Motors | 2212 920KV | 4 | | | |
