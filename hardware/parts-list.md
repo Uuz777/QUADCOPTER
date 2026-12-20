@@ -9,5 +9,5 @@
 | ESCs | 30A (in motor kit) | 4 | incl. | [Amazon AU](https://www.amazon.com.au/dp/B0BW5H7Y8Q) | Built-in 5V BEC: use red wire from one ESC only |
 | Propellers | 1045 (in motor kit) + 1 spare set | 4 + 4 | incl. | [Amazon AU](https://www.amazon.com.au/dp/B0BW5H7Y8Q) | Spare set still to buy |
 | Battery | Zeee 3S 2200 mAh 50C Shorty, XT60 (2-pack) | 2 | $39.94 Prime ($42.29 non-Prime), Amazon.ca | [Amazon CA](https://www.amazon.ca/dp/B0D5LKXHBK) | Needs a LiPo balance charger |
-| Radio / receiver | FlySky FS-i6X transmitter + FS-iA6B receiver (Mode 2) | 1 | $82.99, Amazon.ca | Amazon CA | iBUS to ESP32; needs 4× AA |
+| Radio / receiver | FlySky FS-i6X transmitter + FS-iA6B receiver (Mode 2) | 1 | $82.99, Amazon.ca | [Amazon CA](https://www.amazon.ca/dp/B0B1MLXNY7) | iBUS to ESP32; needs 4× AA |
 | **Total** | | | | | |
