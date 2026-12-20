@@ -26,6 +26,9 @@ A quadcopter on an F450 frame, flown by a **custom ESP32 flight controller** tha
 
 Full list with prices: [hardware/parts-list.md](hardware/parts-list.md)
 
+## Layout
+![Drone layout](hardware/drone-layout.svg)
+
 ## Wiring
 Full design with diagram, power, and safety checklist: **[hardware/wiring.md](hardware/wiring.md)**
 

@@ -66,6 +66,8 @@ GPIO 6–11 are used by the flash chip; GPIO 34–39 are input-only.
 
 ## Motor layout (Quad X, viewed from above)
 
+![Drone layout: top and side view](drone-layout.svg)
+
 ```
         FRONT
   M4 (CW)     M2 (CCW)
