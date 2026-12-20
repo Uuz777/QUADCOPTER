@@ -14,3 +14,4 @@ desktop.ini
 *.bin
 *.elf
 *.o
+!.vscode/extensions.json
