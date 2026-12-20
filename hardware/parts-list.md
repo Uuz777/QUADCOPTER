@@ -8,6 +8,6 @@
 | Motors | havcybin kit: 2212 920KV (2 CW + 2 CCW) | 4 | A$97.65 for motors + ESCs + props | [Amazon AU](https://www.amazon.com.au/dp/B0BW5H7Y8Q) | 3.5 mm bullet connectors pre-fitted |
 | ESCs | 30A (in motor kit) | 4 | incl. | [Amazon AU](https://www.amazon.com.au/dp/B0BW5H7Y8Q) | Built-in 5V BEC: use red wire from one ESC only |
 | Propellers | 1045 (in motor kit) + 1 spare set | 4 + 4 | incl. | [Amazon AU](https://www.amazon.com.au/dp/B0BW5H7Y8Q) | Spare set still to buy |
-| Battery | 3S LiPo 2200–5000 mAh | 1 | | | Plus a balance charger |
+| Battery | Zeee 3S 2200 mAh 50C Shorty, XT60 (2-pack) | 2 | A$39.94 Prime (A$42.29 non-Prime) | Amazon AU | Needs a LiPo balance charger |
 | Radio / receiver | TBD | | | | |
 | **Total** | | | | | |
