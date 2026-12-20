@@ -27,14 +27,15 @@ A quadcopter on an F450 frame, flown by a **custom ESP32 flight controller** tha
 Full list with prices: [hardware/parts-list.md](hardware/parts-list.md)
 
 ## Wiring
-| MPU6050 | ESP32 |
-|---|---|
-| VCC | 3.3V |
-| GND | GND |
-| SDA | GPIO 21 |
-| SCL | GPIO 22 |
+Full design with diagram, power, and safety checklist: **[hardware/wiring.md](hardware/wiring.md)**
 
-Diagram: coming soon (save it as `hardware/wiring.png`)
+| ESP32 pin | Connects to |
+|---|---|
+| GPIO 25 / 26 / 27 / 13 | ESC 1–4 signal (motors M1–M4) |
+| GPIO 21 / 22 | MPU6050 SDA / SCL |
+| GPIO 16 | FS-iA6B receiver iBUS |
+| VIN (5V) | ESC 1 BEC (only one ESC) |
+| 3V3 | MPU6050 VCC |
 
 ## Firmware
 Located in [`firmware/`](firmware/). Built with PlatformIO.
