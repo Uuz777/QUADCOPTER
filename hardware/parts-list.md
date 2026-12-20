@@ -11,5 +11,5 @@ Ordering from **Amazon Canada** (prices in CAD).
 | Propellers | 1045 (in motor kit) + 1 spare set | 4 + 4 | incl. | (motor kit) | Spare set still to buy |
 | Battery | Zeee 3S 2200 mAh 50C Shorty, XT60 (2-pack) | 2 | C$39.94 Prime (C$42.29 non-Prime) | [Amazon CA](https://www.amazon.ca/dp/B0D5LKXHBK) | Needs a LiPo balance charger |
 | Radio / receiver | FlySky FS-i6X transmitter + FS-iA6B receiver (Mode 2) | 1 | C$82.99 | [Amazon CA](https://www.amazon.ca/dp/B0B1MLXNY7) | iBUS to ESP32; needs 4× AA |
-| Charger | HTRC B6 V2 80W 6A balance charger (with power adapter + LiPo safe bag) | 1 | C$50.39 | Amazon CA | Always balance-charge; charge inside the safe bag |
+| Charger | HTRC B6 V2 80W 6A balance charger (with power adapter + LiPo safe bag) | 1 | C$50.39 | [Amazon CA](https://www.amazon.ca/dp/B0G651Z8ZQ) | Always balance-charge; charge inside the safe bag |
 | **Total so far** | | | **≈ C$360** (before spare props) | | |
