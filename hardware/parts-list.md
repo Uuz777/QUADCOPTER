@@ -13,3 +13,13 @@ Ordering from **Amazon Canada** (prices in CAD).
 | Radio / receiver | FlySky FS-i6X transmitter + FS-iA6B receiver (Mode 2) | 1 | C$82.99 | [Amazon CA](https://www.amazon.ca/dp/B0B1MLXNY7) | iBUS to ESP32; needs 4× AA |
 | Charger | HTRC B6 V2 80W 6A balance charger (with power adapter + LiPo safe bag) | 1 | C$50.39 | [Amazon CA](https://www.amazon.ca/dp/B0G651Z8ZQ) | Always balance-charge; charge inside the safe bag |
 | **Total so far** | | | **≈ C$360** (before spare props) | | |
+
+## Tools
+
+| Tool | Model | Price | Notes |
+|---|---|---|---|
+| Soldering iron | TXINLEI 60W adjustable kit (5 tips + stand) | C$13.99 | Use the chisel tip at ~350–380 °C for power board pads |
+| Solder | 63/37 rosin core, 0.8 mm | TBD | |
+| Flux pen | | TBD | |
+| Heat-shrink tubing | Assortment | TBD | |
+| Multimeter | e.g. AstroAI | TBD | Check for shorts before every first power-up |
