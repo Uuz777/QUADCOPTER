@@ -8,11 +8,11 @@ Ordering from **Amazon Canada** (prices in CAD).
 | IMU | MPU-6050 GY-521 module (3-pack, XKD store) | 3 (1 + 2 spares) | C$22.06 + C$5.18 delivery | [Amazon CA](https://www.amazon.ca/dp/B0DYDBMVYK) | I²C, headers included |
 | Motors | havcybin kit: 2212 920KV (2 CW + 2 CCW) | 4 | C$91.14 + C$6.30 delivery (motors + ESCs + props) | [Amazon CA](https://www.amazon.ca/dp/B0BW5H7Y8Q) | 3.5 mm bullet connectors pre-fitted |
 | ESCs | 30A (in motor kit) | 4 | incl. | (motor kit) | Built-in 5V BEC: use red wire from one ESC only |
-| Propellers | 1045 (in motor kit) + 1 spare set | 4 + 4 | incl. | (motor kit) | Spare set still to buy |
+| Propellers | 1045 (in motor kit) + spares: SPARKHOBBY 1045 GF nylon CW/CCW, 1 pair × 2 | 4 + 4 | incl. + C$24.44 | Amazon CA | Spares arrive Jan 12 – Feb 1 |
 | Battery | Zeee 3S 2200 mAh 50C Shorty, XT60 (2-pack) | 2 | C$39.94 Prime (C$42.29 non-Prime) | [Amazon CA](https://www.amazon.ca/dp/B0D5LKXHBK) | Needs a LiPo balance charger |
 | Radio / receiver | FlySky FS-i6X transmitter + FS-iA6B receiver (Mode 2) | 1 | C$82.99 | [Amazon CA](https://www.amazon.ca/dp/B0B1MLXNY7) | iBUS to ESP32; needs 4× AA |
 | Charger | HTRC B6 V2 80W 6A balance charger (with power adapter + LiPo safe bag) | 1 | C$50.39 | [Amazon CA](https://www.amazon.ca/dp/B0G651Z8ZQ) | Always balance-charge; charge inside the safe bag |
-| **Total so far** | | | **≈ C$360** (before spare props) | | |
+| **Total so far** | | | **≈ C$385** (parts) + tools | | |
 
 ## Tools
 
