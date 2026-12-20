@@ -6,7 +6,7 @@ Ordering from **Amazon Canada** (prices in CAD). Rows marked *find on amazon.ca*
 |---|---|---|---|---|---|
 | Frame | YoungRC F450 4-axis frame kit with landing gear | 1 | C$34.84 | [Amazon CA](https://www.amazon.ca/dp/B0776WLHX7) | Built-in PCB power board, landing gear |
 | Flight controller | ELEGOO ESP-WROOM-32 dev board, USB-C, CP2102 (3-pack, model EL-SM-012) | 1 (+2 spares) | C$26.99 / 3 | [Amazon CA](https://www.amazon.ca/dp/B0D8T53CQ5) | Sold by ELEGOO, free delivery |
-| IMU | YUEHISY MPU-6050 (GY-521), 21×16 mm | 3 (1 + 2 spares) | *find on amazon.ca* | [AU ref](https://www.amazon.com.au/dp/B0H75BTFJN) | I²C, free delivery |
+| IMU | MPU-6050 GY-521 module (3-pack, XKD store) | 3 (1 + 2 spares) | C$22.06 + C$5.18 delivery | [Amazon CA](https://www.amazon.ca/dp/B0DYDBMVYK) | I²C, headers included |
 | Motors | havcybin kit: 2212 920KV (2 CW + 2 CCW) | 4 | *find on amazon.ca* | [AU ref](https://www.amazon.com.au/dp/B0BW5H7Y8Q) | 3.5 mm bullet connectors pre-fitted |
 | ESCs | 30A (in motor kit) | 4 | incl. | (motor kit) | Built-in 5V BEC: use red wire from one ESC only |
 | Propellers | 1045 (in motor kit) + 1 spare set | 4 + 4 | incl. | (motor kit) | Spare set still to buy |
