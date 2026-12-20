@@ -18,7 +18,7 @@ Ordering from **Amazon Canada** (prices in CAD).
 
 | Tool | Model | Price | Notes |
 |---|---|---|---|
-| Soldering iron | TXINLEI 60W adjustable kit (5 tips + stand) | C$13.99 | Use the chisel tip at ~350–380 °C for power board pads |
+| Soldering iron | [TXINLEI 60W adjustable kit (5 tips + stand)](https://www.amazon.ca/dp/B08K8VFTF9) | C$13.99 | Use the chisel tip at ~350–380 °C for power board pads |
 | Solder | 63/37 rosin core, 0.8 mm | TBD | |
 | Flux pen | | TBD | |
 | Heat-shrink tubing | Assortment | TBD | |
