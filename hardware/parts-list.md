@@ -20,6 +20,6 @@ Ordering from **Amazon Canada** (prices in CAD).
 |---|---|---|---|
 | Soldering iron | [TXINLEI 60W adjustable kit (5 tips + stand)](https://www.amazon.ca/dp/B08K8VFTF9) | C$13.99 | Use the chisel tip at ~350–380 °C for power board pads |
 | Solder | [BEEYUIHF Sn63/Pb37 rosin core, 0.8 mm, 50 g](https://www.amazon.ca/dp/B0FNW4TLFT) | C$11.59 | Leaded: wash hands after, solder in a ventilated room |
-| Flux pen | | TBD | |
+| Flux pen | [FABULETTA no-clean flux paste pen, soft brush tip](https://www.amazon.ca/dp/B0HN8DN2JC) | C$6.73 | Dab on pads before soldering XT60, ESC and motor wires |
 | Heat-shrink tubing | Assortment | TBD | |
 | Multimeter | e.g. AstroAI | TBD | Check for shorts before every first power-up |
