@@ -22,4 +22,4 @@ Ordering from **Amazon Canada** (prices in CAD).
 | Solder | [BEEYUIHF Sn63/Pb37 rosin core, 0.8 mm, 50 g](https://www.amazon.ca/dp/B0FNW4TLFT) | C$11.59 | Leaded: wash hands after, solder in a ventilated room |
 | Flux pen | [FABULETTA no-clean flux paste pen, soft brush tip](https://www.amazon.ca/dp/B0HN8DN2JC) | C$6.73 | Dab on pads before soldering XT60, ESC and motor wires |
 | Heat-shrink tubing | Assortment | TBD | |
-| Multimeter | e.g. AstroAI | TBD | Check for shorts before every first power-up |
+| Multimeter | [LJPXHHU digital multimeter with continuity buzzer (orange)](https://www.amazon.ca/dp/B07H65J7DQ) | C$19.98 | Check for shorts before every first power-up |
