@@ -2,6 +2,10 @@
 
 How every part of the QUADCOPTER connects. Check this before soldering anything.
 
+## Full wiring diagram
+
+![Full wiring diagram](wiring-diagram.png)
+
 ## System diagram
 
 ```mermaid

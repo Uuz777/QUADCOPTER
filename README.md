@@ -30,6 +30,8 @@ Full list with prices: [hardware/parts-list.md](hardware/parts-list.md)
 ![Drone layout](hardware/drone-layout.svg)
 
 ## Wiring
+![Wiring diagram](hardware/wiring-diagram.png)
+
 Full design with diagram, power, and safety checklist: **[hardware/wiring.md](hardware/wiring.md)**
 
 | ESP32 pin | Connects to |

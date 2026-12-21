@@ -1,0 +1,225 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1250" viewBox="0 0 1500 1250" font-family="Arial, Helvetica, sans-serif">
+<rect width="1500" height="1250" fill="#fff"/>
+<defs><clipPath id="bus"><rect x="251" y="406" width="1068" height="73"/></clipPath></defs>
+<text x="750" y="42" text-anchor="middle" font-size="28" font-weight="bold" fill="#222">QUADCOPTER wiring diagram</text>
+<text x="750" y="70" text-anchor="middle" font-size="16" fill="#555">F450 · ESP32 flight controller · 3S LiPo · not to scale</text>
+<rect x="250" y="405" width="1070" height="75" rx="8" fill="#fff8e1" stroke="#f9a825" stroke-width="2"/>
+<text x="335" y="505" text-anchor="start" font-size="13" fill="#8d6e00" font-weight="bold">F450 power board</text>
+<text x="335" y="522" text-anchor="start" font-size="11" fill="#8d6e00">(pads on bottom plate)</text>
+<path d="M280,430 L1300,430" fill="none" stroke="#d32f2f" stroke-width="6" stroke-linejoin="round"/>
+<path d="M280,460 L1300,460" fill="none" stroke="#222" stroke-width="6" stroke-linejoin="round"/>
+<text x="1310" y="435" text-anchor="start" font-size="18" fill="#d32f2f" font-weight="bold">+</text>
+<text x="1310" y="465" text-anchor="start" font-size="18" fill="#222" font-weight="bold">−</text>
+<circle cx="560" cy="130" r="48" fill="#e3f2fd" stroke="#546e7a" stroke-width="2.5"/>
+<text x="560" y="118" text-anchor="middle" font-size="20" fill="#222" font-weight="bold">M1</text>
+<text x="560" y="136" text-anchor="middle" font-size="13" fill="#444">CW</text>
+<text x="560" y="153" text-anchor="middle" font-size="11" fill="#555">rear right</text>
+<path d="M540,230 L540,178" fill="none" stroke="#455a64" stroke-width="3" stroke-linejoin="round"/>
+<path d="M560,230 L560,178" fill="none" stroke="#fbc02d" stroke-width="3" stroke-linejoin="round"/>
+<path d="M580,230 L580,178" fill="none" stroke="#0277bd" stroke-width="3" stroke-linejoin="round"/>
+<rect x="475" y="230" width="170" height="105" rx="8" fill="#eceff1" stroke="#455a64" stroke-width="2"/>
+<text x="560" y="268" text-anchor="middle" font-size="18" fill="#222" font-weight="bold">ESC 1</text>
+<text x="560" y="288" text-anchor="middle" font-size="12" fill="#555">30A, 5V BEC</text>
+<path d="M500,335 L500,430" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<circle cx="500" cy="430" r="5" fill="#d32f2f"/>
+<path d="M522,335 L522,460" fill="none" stroke="#fff8e1" stroke-width="13" clip-path="url(#bus)"/>
+<path d="M522,335 L522,460" fill="none" stroke="#222" stroke-width="5" stroke-linejoin="round"/>
+<circle cx="522" cy="460" r="5" fill="#222"/>
+<text x="511" y="322" text-anchor="middle" font-size="10" fill="#666">power</text>
+<text x="605" y="322" text-anchor="middle" font-size="10" fill="#666">signal plug</text>
+<circle cx="780" cy="130" r="48" fill="#e8f5e9" stroke="#546e7a" stroke-width="2.5"/>
+<text x="780" y="118" text-anchor="middle" font-size="20" fill="#222" font-weight="bold">M2</text>
+<text x="780" y="136" text-anchor="middle" font-size="13" fill="#444">CCW</text>
+<text x="780" y="153" text-anchor="middle" font-size="11" fill="#555">front right</text>
+<path d="M760,230 L760,178" fill="none" stroke="#455a64" stroke-width="3" stroke-linejoin="round"/>
+<path d="M780,230 L780,178" fill="none" stroke="#fbc02d" stroke-width="3" stroke-linejoin="round"/>
+<path d="M800,230 L800,178" fill="none" stroke="#0277bd" stroke-width="3" stroke-linejoin="round"/>
+<rect x="695" y="230" width="170" height="105" rx="8" fill="#eceff1" stroke="#455a64" stroke-width="2"/>
+<text x="780" y="268" text-anchor="middle" font-size="18" fill="#222" font-weight="bold">ESC 2</text>
+<text x="780" y="288" text-anchor="middle" font-size="12" fill="#555">30A, 5V BEC</text>
+<path d="M720,335 L720,430" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<circle cx="720" cy="430" r="5" fill="#d32f2f"/>
+<path d="M742,335 L742,460" fill="none" stroke="#fff8e1" stroke-width="13" clip-path="url(#bus)"/>
+<path d="M742,335 L742,460" fill="none" stroke="#222" stroke-width="5" stroke-linejoin="round"/>
+<circle cx="742" cy="460" r="5" fill="#222"/>
+<text x="731" y="322" text-anchor="middle" font-size="10" fill="#666">power</text>
+<text x="825" y="322" text-anchor="middle" font-size="10" fill="#666">signal plug</text>
+<circle cx="1000" cy="130" r="48" fill="#e8f5e9" stroke="#546e7a" stroke-width="2.5"/>
+<text x="1000" y="118" text-anchor="middle" font-size="20" fill="#222" font-weight="bold">M3</text>
+<text x="1000" y="136" text-anchor="middle" font-size="13" fill="#444">CCW</text>
+<text x="1000" y="153" text-anchor="middle" font-size="11" fill="#555">rear left</text>
+<path d="M980,230 L980,178" fill="none" stroke="#455a64" stroke-width="3" stroke-linejoin="round"/>
+<path d="M1000,230 L1000,178" fill="none" stroke="#fbc02d" stroke-width="3" stroke-linejoin="round"/>
+<path d="M1020,230 L1020,178" fill="none" stroke="#0277bd" stroke-width="3" stroke-linejoin="round"/>
+<rect x="915" y="230" width="170" height="105" rx="8" fill="#eceff1" stroke="#455a64" stroke-width="2"/>
+<text x="1000" y="268" text-anchor="middle" font-size="18" fill="#222" font-weight="bold">ESC 3</text>
+<text x="1000" y="288" text-anchor="middle" font-size="12" fill="#555">30A, 5V BEC</text>
+<path d="M940,335 L940,430" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<circle cx="940" cy="430" r="5" fill="#d32f2f"/>
+<path d="M962,335 L962,460" fill="none" stroke="#fff8e1" stroke-width="13" clip-path="url(#bus)"/>
+<path d="M962,335 L962,460" fill="none" stroke="#222" stroke-width="5" stroke-linejoin="round"/>
+<circle cx="962" cy="460" r="5" fill="#222"/>
+<text x="951" y="322" text-anchor="middle" font-size="10" fill="#666">power</text>
+<text x="1045" y="322" text-anchor="middle" font-size="10" fill="#666">signal plug</text>
+<circle cx="1220" cy="130" r="48" fill="#e3f2fd" stroke="#546e7a" stroke-width="2.5"/>
+<text x="1220" y="118" text-anchor="middle" font-size="20" fill="#222" font-weight="bold">M4</text>
+<text x="1220" y="136" text-anchor="middle" font-size="13" fill="#444">CW</text>
+<text x="1220" y="153" text-anchor="middle" font-size="11" fill="#555">front left</text>
+<path d="M1200,230 L1200,178" fill="none" stroke="#455a64" stroke-width="3" stroke-linejoin="round"/>
+<path d="M1220,230 L1220,178" fill="none" stroke="#fbc02d" stroke-width="3" stroke-linejoin="round"/>
+<path d="M1240,230 L1240,178" fill="none" stroke="#0277bd" stroke-width="3" stroke-linejoin="round"/>
+<rect x="1135" y="230" width="170" height="105" rx="8" fill="#eceff1" stroke="#455a64" stroke-width="2"/>
+<text x="1220" y="268" text-anchor="middle" font-size="18" fill="#222" font-weight="bold">ESC 4</text>
+<text x="1220" y="288" text-anchor="middle" font-size="12" fill="#555">30A, 5V BEC</text>
+<path d="M1160,335 L1160,430" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<circle cx="1160" cy="430" r="5" fill="#d32f2f"/>
+<path d="M1182,335 L1182,460" fill="none" stroke="#fff8e1" stroke-width="13" clip-path="url(#bus)"/>
+<path d="M1182,335 L1182,460" fill="none" stroke="#222" stroke-width="5" stroke-linejoin="round"/>
+<circle cx="1182" cy="460" r="5" fill="#222"/>
+<text x="1171" y="322" text-anchor="middle" font-size="10" fill="#666">power</text>
+<text x="1265" y="322" text-anchor="middle" font-size="10" fill="#666">signal plug</text>
+<rect x="440" y="640" width="900" height="190" rx="8" fill="#263238" stroke="#000" stroke-width="2"/>
+<text x="890.0" y="730" text-anchor="middle" font-size="22" fill="#ffca28" font-weight="bold">ESP32 dev board (ELEGOO ESP-WROOM-32)</text>
+<text x="890.0" y="758" text-anchor="middle" font-size="14" fill="#cfd8dc">flight controller: reads sensors + sticks, drives 4 motors</text>
+<path d="M585,335 L585,640" fill="none" stroke="#fff8e1" stroke-width="11" clip-path="url(#bus)"/>
+<path d="M585,335 L585,640" fill="none" stroke="#1565c0" stroke-width="3" stroke-linejoin="round"/>
+<rect x="578" y="633" width="14" height="14" fill="#b0bec5" stroke="#fff"/>
+<text x="585" y="664" text-anchor="middle" font-size="12" fill="#fff" font-weight="bold">G25</text>
+<path d="M625,335 L625,640" fill="none" stroke="#fff8e1" stroke-width="11" clip-path="url(#bus)"/>
+<path d="M625,335 L625,640" fill="none" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<rect x="618" y="633" width="14" height="14" fill="#b0bec5" stroke="#fff"/>
+<text x="625" y="664" text-anchor="middle" font-size="12" fill="#fff" font-weight="bold">GND</text>
+<path d="M605,335 L605,560 L480,560 L480,640" fill="none" stroke="#fff8e1" stroke-width="12" clip-path="url(#bus)"/>
+<path d="M605,335 L605,560 L480,560 L480,640" fill="none" stroke="#ef6c00" stroke-width="4" stroke-linejoin="round"/>
+<rect x="473" y="633" width="14" height="14" fill="#b0bec5" stroke="#fff"/>
+<text x="480" y="664" text-anchor="middle" font-size="12" fill="#fff" font-weight="bold">VIN</text>
+<text x="470" y="600" text-anchor="end" font-size="12" fill="#ef6c00" font-weight="bold">5 V from ESC 1 red</text>
+<text x="470" y="616" text-anchor="end" font-size="11" fill="#ef6c00">(the ONLY BEC used)</text>
+<path d="M805,335 L805,640" fill="none" stroke="#fff8e1" stroke-width="11" clip-path="url(#bus)"/>
+<path d="M805,335 L805,640" fill="none" stroke="#1565c0" stroke-width="3" stroke-linejoin="round"/>
+<rect x="798" y="633" width="14" height="14" fill="#b0bec5" stroke="#fff"/>
+<text x="805" y="664" text-anchor="middle" font-size="12" fill="#fff" font-weight="bold">G26</text>
+<path d="M845,335 L845,640" fill="none" stroke="#fff8e1" stroke-width="11" clip-path="url(#bus)"/>
+<path d="M845,335 L845,640" fill="none" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<rect x="838" y="633" width="14" height="14" fill="#b0bec5" stroke="#fff"/>
+<text x="845" y="664" text-anchor="middle" font-size="12" fill="#fff" font-weight="bold">GND</text>
+<path d="M825,335 L825,375" fill="none" stroke="#fff8e1" stroke-width="11" clip-path="url(#bus)"/>
+<path d="M825,335 L825,375" fill="none" stroke="#d32f2f" stroke-width="3" stroke-linejoin="round"/>
+<path d="M818,368 L832,382 M832,368 L818,382" stroke="#d32f2f" stroke-width="3"/>
+<path d="M1025,335 L1025,640" fill="none" stroke="#fff8e1" stroke-width="11" clip-path="url(#bus)"/>
+<path d="M1025,335 L1025,640" fill="none" stroke="#1565c0" stroke-width="3" stroke-linejoin="round"/>
+<rect x="1018" y="633" width="14" height="14" fill="#b0bec5" stroke="#fff"/>
+<text x="1025" y="664" text-anchor="middle" font-size="12" fill="#fff" font-weight="bold">G27</text>
+<path d="M1065,335 L1065,640" fill="none" stroke="#fff8e1" stroke-width="11" clip-path="url(#bus)"/>
+<path d="M1065,335 L1065,640" fill="none" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<rect x="1058" y="633" width="14" height="14" fill="#b0bec5" stroke="#fff"/>
+<text x="1065" y="664" text-anchor="middle" font-size="12" fill="#fff" font-weight="bold">GND</text>
+<path d="M1045,335 L1045,375" fill="none" stroke="#fff8e1" stroke-width="11" clip-path="url(#bus)"/>
+<path d="M1045,335 L1045,375" fill="none" stroke="#d32f2f" stroke-width="3" stroke-linejoin="round"/>
+<path d="M1038,368 L1052,382 M1052,368 L1038,382" stroke="#d32f2f" stroke-width="3"/>
+<path d="M1245,335 L1245,640" fill="none" stroke="#fff8e1" stroke-width="11" clip-path="url(#bus)"/>
+<path d="M1245,335 L1245,640" fill="none" stroke="#1565c0" stroke-width="3" stroke-linejoin="round"/>
+<rect x="1238" y="633" width="14" height="14" fill="#b0bec5" stroke="#fff"/>
+<text x="1245" y="664" text-anchor="middle" font-size="12" fill="#fff" font-weight="bold">G13</text>
+<path d="M1285,335 L1285,640" fill="none" stroke="#fff8e1" stroke-width="11" clip-path="url(#bus)"/>
+<path d="M1285,335 L1285,640" fill="none" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<rect x="1278" y="633" width="14" height="14" fill="#b0bec5" stroke="#fff"/>
+<text x="1285" y="664" text-anchor="middle" font-size="12" fill="#fff" font-weight="bold">GND</text>
+<path d="M1265,335 L1265,375" fill="none" stroke="#fff8e1" stroke-width="11" clip-path="url(#bus)"/>
+<path d="M1265,335 L1265,375" fill="none" stroke="#d32f2f" stroke-width="3" stroke-linejoin="round"/>
+<path d="M1258,368 L1272,382 M1272,368 L1258,382" stroke="#d32f2f" stroke-width="3"/>
+<rect x="40" y="385" width="160" height="120" rx="8" fill="#1565c0" stroke="#0d47a1" stroke-width="2"/>
+<text x="120" y="425" text-anchor="middle" font-size="18" fill="#fff" font-weight="bold">3S LiPo</text>
+<text x="120" y="447" text-anchor="middle" font-size="12" fill="#e3f2fd">11.1 V · 2200 mAh</text>
+<text x="120" y="467" text-anchor="middle" font-size="12" fill="#e3f2fd">(12.6 V full)</text>
+<text x="120" y="520" text-anchor="middle" font-size="12" fill="#333" font-weight="bold">XT60 plug</text>
+<path d="M200,430 L280,430" fill="none" stroke="#d32f2f" stroke-width="6" stroke-linejoin="round"/>
+<path d="M200,460 L280,460" fill="none" stroke="#222" stroke-width="6" stroke-linejoin="round"/>
+<text x="240" y="422" text-anchor="middle" font-size="14" fill="#d32f2f" font-weight="bold">+</text>
+<text x="240" y="482" text-anchor="middle" font-size="14" fill="#222" font-weight="bold">−</text>
+<path d="M320,430 L320,460" fill="none" stroke="#fff8e1" stroke-width="11" clip-path="url(#bus)"/>
+<path d="M320,430 L320,460" fill="none" stroke="#d32f2f" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="320" cy="430" r="5" fill="#d32f2f"/>
+<path d="M320,460 L320,560" fill="none" stroke="#d32f2f" stroke-width="3" stroke-linejoin="round"/>
+<rect x="308" y="560" width="24" height="60" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="300" y="595" text-anchor="end" font-size="12" fill="#222" font-weight="bold">10 kΩ</text>
+<path d="M320,620 L320,700" fill="none" stroke="#555" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="320" cy="700" r="5" fill="#555"/>
+<rect x="308" y="700" width="24" height="60" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="300" y="735" text-anchor="end" font-size="12" fill="#222" font-weight="bold">2.2 kΩ</text>
+<path d="M320,760 L320,790" fill="none" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<path d="M304,790 L336,790" fill="none" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<path d="M310,797 L330,797" fill="none" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<path d="M316,804 L324,804" fill="none" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<text x="320" y="825" text-anchor="middle" font-size="11" fill="#222">GND</text>
+<path d="M320,700 L440,700" fill="none" stroke="#555" stroke-width="3" stroke-linejoin="round"/>
+<rect x="433" y="693" width="14" height="14" fill="#b0bec5" stroke="#fff"/>
+<text x="454" y="705" text-anchor="start" font-size="12" fill="#fff" font-weight="bold">G34</text>
+<text x="330" y="690" text-anchor="start" font-size="11" fill="#555">≈ 2.3 V max</text>
+<text x="890.0" y="782" text-anchor="middle" font-size="12" fill="#90a4ae">on-board LED = G2 (status light)</text>
+<rect x="470" y="960" width="330" height="110" rx="8" fill="#1b5e20" stroke="#0b3d0b" stroke-width="2"/>
+<text x="635" y="1030" text-anchor="middle" font-size="17" fill="#fff" font-weight="bold">MPU6050 (GY-521) IMU</text>
+<text x="635" y="1052" text-anchor="middle" font-size="11" fill="#c8e6c9">gyro + accelerometer · mount flat, arrow forward</text>
+<path d="M510,830 L510,960" fill="none" stroke="#8e24aa" stroke-width="3" stroke-linejoin="round"/>
+<rect x="503" y="823" width="14" height="14" fill="#b0bec5" stroke="#fff"/>
+<text x="510" y="816" text-anchor="middle" font-size="12" fill="#fff" font-weight="bold">3V3</text>
+<text x="510" y="984" text-anchor="middle" font-size="12" fill="#fff" font-weight="bold">VCC</text>
+<path d="M572,830 L572,960" fill="none" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<rect x="565" y="823" width="14" height="14" fill="#b0bec5" stroke="#fff"/>
+<text x="572" y="816" text-anchor="middle" font-size="12" fill="#fff" font-weight="bold">GND</text>
+<text x="572" y="984" text-anchor="middle" font-size="12" fill="#fff" font-weight="bold">GND</text>
+<path d="M634,830 L634,960" fill="none" stroke="#2e7d32" stroke-width="3" stroke-linejoin="round"/>
+<rect x="627" y="823" width="14" height="14" fill="#b0bec5" stroke="#fff"/>
+<text x="634" y="816" text-anchor="middle" font-size="12" fill="#fff" font-weight="bold">G22</text>
+<text x="634" y="984" text-anchor="middle" font-size="12" fill="#fff" font-weight="bold">SCL</text>
+<path d="M696,830 L696,960" fill="none" stroke="#2e7d32" stroke-width="3" stroke-linejoin="round"/>
+<rect x="689" y="823" width="14" height="14" fill="#b0bec5" stroke="#fff"/>
+<text x="696" y="816" text-anchor="middle" font-size="12" fill="#fff" font-weight="bold">G21</text>
+<text x="696" y="984" text-anchor="middle" font-size="12" fill="#fff" font-weight="bold">SDA</text>
+<path d="M758,830 L758,960" fill="none" stroke="#1565c0" stroke-width="3" stroke-linejoin="round"/>
+<rect x="751" y="823" width="14" height="14" fill="#b0bec5" stroke="#fff"/>
+<text x="758" y="816" text-anchor="middle" font-size="12" fill="#fff" font-weight="bold">G4</text>
+<text x="758" y="984" text-anchor="middle" font-size="12" fill="#fff" font-weight="bold">INT</text>
+<text x="635" y="1090" text-anchor="middle" font-size="12" fill="#333">VCC goes to 3V3, never 5V. INT is optional.</text>
+<rect x="930" y="960" width="330" height="110" rx="8" fill="#37474f" stroke="#000" stroke-width="2"/>
+<text x="1095" y="1030" text-anchor="middle" font-size="17" fill="#fff" font-weight="bold">FlySky FS-iA6B receiver</text>
+<text x="1095" y="1052" text-anchor="middle" font-size="11" fill="#cfd8dc">iBUS servo port (bind to FS-i6X)</text>
+<path d="M1020,830 L1020,960" fill="none" stroke="#1565c0" stroke-width="3" stroke-linejoin="round"/>
+<rect x="1013" y="823" width="14" height="14" fill="#b0bec5" stroke="#fff"/>
+<text x="1020" y="816" text-anchor="middle" font-size="12" fill="#fff" font-weight="bold">G16</text>
+<text x="1020" y="984" text-anchor="middle" font-size="13" fill="#fff" font-weight="bold">iBUS</text>
+<path d="M1095,830 L1095,960" fill="none" stroke="#ef6c00" stroke-width="3" stroke-linejoin="round"/>
+<rect x="1088" y="823" width="14" height="14" fill="#b0bec5" stroke="#fff"/>
+<text x="1095" y="816" text-anchor="middle" font-size="12" fill="#fff" font-weight="bold">VIN 5V</text>
+<text x="1095" y="984" text-anchor="middle" font-size="13" fill="#fff" font-weight="bold">+</text>
+<path d="M1170,830 L1170,960" fill="none" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<rect x="1163" y="823" width="14" height="14" fill="#b0bec5" stroke="#fff"/>
+<text x="1170" y="816" text-anchor="middle" font-size="12" fill="#fff" font-weight="bold">GND</text>
+<text x="1170" y="984" text-anchor="middle" font-size="13" fill="#fff" font-weight="bold">−</text>
+<text x="1095" y="1090" text-anchor="middle" font-size="12" fill="#333">iBUS signal → G16 (UART2 RX, 115200 baud)</text>
+<text x="40" y="1120" text-anchor="start" font-size="15" fill="#222" font-weight="bold">Wire colours</text>
+<path d="M40,1145 L80,1145" fill="none" stroke="#d32f2f" stroke-width="5" stroke-linejoin="round"/>
+<text x="90" y="1150" text-anchor="start" font-size="13" fill="#333">battery + (11.1 V)</text>
+<path d="M330,1145 L370,1145" fill="none" stroke="#222" stroke-width="5" stroke-linejoin="round"/>
+<text x="380" y="1150" text-anchor="start" font-size="13" fill="#333">ground (−)</text>
+<path d="M620,1145 L660,1145" fill="none" stroke="#ef6c00" stroke-width="5" stroke-linejoin="round"/>
+<text x="670" y="1150" text-anchor="start" font-size="13" fill="#333">5 V from ESC 1</text>
+<path d="M910,1145 L950,1145" fill="none" stroke="#8e24aa" stroke-width="5" stroke-linejoin="round"/>
+<text x="960" y="1150" text-anchor="start" font-size="13" fill="#333">3.3 V</text>
+<path d="M40,1173 L80,1173" fill="none" stroke="#1565c0" stroke-width="5" stroke-linejoin="round"/>
+<text x="90" y="1178" text-anchor="start" font-size="13" fill="#333">signal</text>
+<path d="M330,1173 L370,1173" fill="none" stroke="#2e7d32" stroke-width="5" stroke-linejoin="round"/>
+<text x="380" y="1178" text-anchor="start" font-size="13" fill="#333">I²C (SDA/SCL)</text>
+<path d="M620,1173 L660,1173" fill="none" stroke="#455a64" stroke-width="5" stroke-linejoin="round"/>
+<text x="670" y="1178" text-anchor="start" font-size="13" fill="#333">motor phase wires</text>
+<text x="40" y="140" text-anchor="start" font-size="14" fill="#b71c1c" font-weight="bold">Before the battery goes in:</text>
+<text x="40" y="164" text-anchor="start" font-size="13" fill="#333">• Props OFF</text>
+<text x="40" y="184" text-anchor="start" font-size="13" fill="#333">• Multimeter beep test:</text>
+<text x="52" y="204" text-anchor="start" font-size="13" fill="#333">+ and − must NOT beep</text>
+<text x="40" y="224" text-anchor="start" font-size="13" fill="#333">• Only ESC 1 red → VIN</text>
+<text x="40" y="244" text-anchor="start" font-size="13" fill="#d32f2f">Red X = ESC 2–4 red wire</text>
+<text x="52" y="264" text-anchor="start" font-size="13" fill="#333">pulled out or taped</text>
+<text x="40" y="284" text-anchor="start" font-size="13" fill="#333">• Never USB + battery</text>
+<text x="52" y="304" text-anchor="start" font-size="13" fill="#333">with ESC 1 red plugged in</text>
+<text x="750" y="1235" text-anchor="middle" font-size="12" fill="#888">github.com/Uuz777/QUADCOPTER · hardware/wiring.md</text>
+</svg>
