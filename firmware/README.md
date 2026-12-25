@@ -10,33 +10,67 @@ ESP32 flight controller code, built with PlatformIO in VS Code.
 ## Code layout
 | File | Job |
 |---|---|
-| `src/config.h` | Every pin and setting in one place (matches `hardware/wiring.md`) |
-| `src/imu.h/.cpp` | Reads the MPU6050 gyro and accelerometer, converts to deg/s and g |
-| `src/attitude.h` | Complementary filter: works out roll and pitch angles |
-| `src/main.cpp` | Fixed 250 Hz control loop that ties it all together |
+| `src/config.h` | Every pin, channel, limit and PID gain in one place |
+| `src/imu.h/.cpp` | Reads the MPU6050 gyro and accelerometer |
+| `src/attitude.h` | Complementary filter: roll and pitch angles |
+| `src/receiver.h/.cpp` | Decodes the FlySky iBUS signal (14 channels) |
+| `src/motors.h/.cpp` | ESC signals (1000 to 2000 us) using the ESP32's hardware PWM |
+| `src/pid.h` | PID controller |
+| `src/main.cpp` | The 250 Hz loop: sense, listen, decide (arm/failsafe), control, act |
+
+## How it flies (angle / self-level mode)
+1. Sticks set a **wanted angle** (up to 30 deg) for roll and pitch, and a **wanted spin rate** for yaw.
+2. Angle loop: `wanted rate = 2.0 x (wanted angle - measured angle)`.
+3. Rate PIDs turn the rate error into a motor correction in microseconds.
+4. The Quad X mixer adds or subtracts that correction from each motor.
+
+## Safety features
+- Can't arm unless: arm switch flipped OFF then ON, throttle at the bottom, radio OK, drone roughly level.
+- Can't arm at power-on even if the switch was left on.
+- **Failsafe:** no radio for 0.5 s = motors stop.
+- Tilted more than 60 deg while armed = motors stop.
+- Low battery (under 10.5 V) = LED blinks fast. Land.
+
+## Status LED
+| LED | Meaning |
+|---|---|
+| Slow blink | Disarmed, ready |
+| Solid | **ARMED**, motors spinning |
+| Fast blink | Low battery |
+| Very fast blink, nothing printed | MPU6050 not found |
 
 ## Build stages
-Each stage is tested on the bench before the next one starts. **Props stay OFF until Stage 7.**
+**Props stay OFF until Stage 7.**
 
 | Stage | What it adds | Status |
 |---|---|---|
-| 1 | Bench test: LED blink + raw MPU6050 values | ✅ Done (build passed) |
-| 2 | IMU driver, gyro calibration, roll/pitch angles, 250 Hz loop | ✅ Code written, test when parts arrive |
-| 3 | Receiver: read the FlySky sticks over iBUS (GPIO 16) | ⏳ Next |
-| 4 | Motors: ESC signals, ESC calibration, arm/disarm switch (props OFF) | ⏳ |
-| 5 | PID controllers + Quad X mixer | ⏳ |
-| 6 | Safety: failsafe on signal loss, low-battery warning | ⏳ |
-| 7 | Tethered first hover and PID tuning | ⏳ |
+| 1 | Bench test: LED blink + raw MPU6050 values | ✅ Done |
+| 2 | IMU driver, gyro calibration, roll/pitch angles, 250 Hz loop | ✅ Code written |
+| 3 | Receiver: FlySky sticks over iBUS (GPIO 16) | ✅ Code written |
+| 4 | Motors: ESC signals, ESC calibration, arm/disarm switch | ✅ Code written |
+| 5 | PID controllers + Quad X mixer | ✅ Code written |
+| 6 | Failsafe, crash cut-off, low-battery warning | ✅ Code written |
+| 7 | Tethered first hover and PID tuning | ⏳ After all bench tests pass |
 
-## Stage 2 test (when the ESP32 and MPU6050 arrive)
-1. Wire the MPU6050: VCC → **3V3**, GND → GND, SDA → GPIO 21, SCL → GPIO 22.
-2. Lay the sensor flat with its printed arrow (X) pointing to the **front** of the drone.
-3. Upload, open the Serial Monitor, and **don't touch it** for 2 seconds while it calibrates.
-4. Lying flat, roll and pitch should both read close to **0**.
-5. Tilt it and check the signs:
-   - right side down → **roll positive**
-   - nose up → **pitch positive**
-   - turn it left (counter-clockwise from above) → **yawRate positive**
-   If any sign is backwards, note which one. It's a one-line fix.
-6. `loop max` should stay well under **4000 us**, and `i2c errors` should stay at 0.
-7. If the LED blinks very fast and nothing prints, the MPU6050 wasn't found: check the wiring.
+## Transmitter setup (FlySky FS-i6X), once
+1. Bind the FS-iA6B receiver to the transmitter (see the FlySky manual).
+2. **Functions setup → Aux. channels → Channel 5 → SwA.** SwA is now the ARM switch.
+3. Set **output mode** to **iBUS** (System setup → RX setup → Output mode → iBUS).
+4. Wire the receiver's iBUS **servo** port signal to GPIO 16.
+
+## Bench tests (PROPS OFF, in this order)
+1. **Sensors:** power by USB, open the Serial Monitor. Tilt the drone: right side down → roll +, nose up → pitch +.
+2. **Radio:** move each stick and check the `RX` numbers: roll stick right → `r` goes up, throttle up → `thr` goes up, SwA → `arm` about 2000.
+   If pitch stick forward makes `p` go **down**, reverse channel 2 on the transmitter (Functions setup → Reverse).
+3. **ESC calibration** (once):
+   - unplug ESC 1's red wire from the ESP32, power the ESP32 by USB
+   - transmitter on, **throttle stick at FULL**, reset the ESP32
+   - follow the Serial Monitor: plug in the battery, wait for the beeps, throttle down, wait for the beeps
+   - unplug everything, put ESC 1's red wire back
+4. **Motor direction:** arm, raise the throttle a little. Check each motor spins the right way (see `hardware/drone-layout.svg`).
+   Wrong way = swap any two of that motor's three wires.
+5. **Mixer check:** armed, throttle about 1/3. Tilt the drone by hand:
+   - right side down → the **right** motors (M1, M2) should speed up
+   - nose down → the **front** motors (M2, M4) should speed up
+   If one is backwards, **stop**: that axis's sign needs fixing before props go on.
+6. **Failsafe:** armed, then switch the transmitter off. The motors must stop within half a second.
