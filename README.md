@@ -66,5 +66,8 @@ Thrust and weight estimate: [docs/thrust-calculation.md](docs/thrust-calculation
 
 How and why it flies (physics, motor mixing, PID, flight time): [docs/flight-physics.md](docs/flight-physics.md)
 
+## References
+Guides and sources used for this build: [docs/references.md](docs/references.md)
+
 ## License
 MIT
