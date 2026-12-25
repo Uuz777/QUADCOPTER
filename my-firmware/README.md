@@ -5,7 +5,7 @@ The finished reference version is in [`../firmware`](../firmware).
 
 | Lesson | Goal | Status |
 |---|---|---|
-| 1 | Blink the LED and print a counter | In progress |
+| 1 | Blink the LED and print a counter | ✅ Written (upload when the ESP32 arrives) |
 | 2 | Read the MPU6050 over I2C | |
 | 3 | Gyro calibration + tilt angles (complementary filter) | |
 | 4 | Fixed 250 Hz control loop | |
