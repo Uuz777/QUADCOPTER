@@ -1,54 +1,85 @@
-// Step 1: bench test. Blinks the on-board LED and reads the MPU6050.
-// Wiring: MPU6050 VCC -> 3.3V, GND -> GND, SDA -> GPIO21, SCL -> GPIO22
-// Without the MPU6050 connected, the LED still blinks and Serial says "not found".
+// QUADCOPTER flight controller
+// Stage 2: IMU + tilt angles. NO motors are driven yet.
+//
+// What it does:
+//   1. Finds the MPU6050 and measures the gyro offset (keep the board STILL for ~2 s).
+//   2. Runs a fixed 250 Hz loop: read sensor -> update roll/pitch angles.
+//   3. Prints roll, pitch, yaw rate and loop timing 10 times a second.
+//
+// Test: tilt the board right, left, nose up, nose down and check the signs
+// match the comments in attitude.h. See firmware/README.md, Stage 2.
 
 #include <Arduino.h>
-#include <Wire.h>
+#include "config.h"
+#include "imu.h"
+#include "attitude.h"
 
-const int LED_PIN = 2;          // blue on-board LED on most ESP32 dev boards
-const uint8_t MPU_ADDR = 0x68;  // MPU6050 I2C address (AD0 pin low)
+Imu imu;
+Attitude att;
 
-void writeRegister(uint8_t reg, uint8_t value) {
-  Wire.beginTransmission(MPU_ADDR);
-  Wire.write(reg);
-  Wire.write(value);
-  Wire.endTransmission();
-}
+uint32_t lastLoopUs = 0;
+uint32_t loopCount = 0;
+uint32_t maxWorkUs = 0;    // longest time the loop body took (must stay under 4000 us)
+uint32_t readErrors = 0;
 
-bool mpuFound() {
-  Wire.beginTransmission(MPU_ADDR);
-  Wire.write(0x75);  // WHO_AM_I register
-  if (Wire.endTransmission(false) != 0) return false;
-  Wire.requestFrom(MPU_ADDR, (uint8_t)1);
-  return Wire.available() && Wire.read() == 0x68;
+void haltWithBlink(int periodMs) {
+  // Something is wrong: blink fast forever so you can see it without the Serial Monitor.
+  while (true) {
+    digitalWrite(cfg::PIN_LED, !digitalRead(cfg::PIN_LED));
+    delay(periodMs);
+  }
 }
 
 void setup() {
-  pinMode(LED_PIN, OUTPUT);
+  pinMode(cfg::PIN_LED, OUTPUT);
+  digitalWrite(cfg::PIN_LED, HIGH);
   Serial.begin(115200);
   delay(500);
-  Serial.println("QUADCOPTER flight controller - bench test");
+  Serial.println();
+  Serial.println("QUADCOPTER flight controller - Stage 2: IMU + attitude");
 
-  Wire.begin(21, 22);  // SDA, SCL
-  if (mpuFound()) {
-    writeRegister(0x6B, 0x00);  // PWR_MGMT_1: wake up the sensor
-    Serial.println("MPU6050 found");
-  } else {
-    Serial.println("MPU6050 not found - check wiring");
+  if (!imu.begin(cfg::PIN_SDA, cfg::PIN_SCL)) {
+    Serial.println("ERROR: MPU6050 not found. Check VCC->3V3, GND, SDA->21, SCL->22.");
+    haltWithBlink(100);
   }
+  Serial.println("MPU6050 found. Calibrating gyro - keep the board STILL...");
+  imu.calibrateGyro(1000);
+  Serial.println("Calibration done.");
+
+  imu.read();
+  att.reset(imu.ax, imu.ay, imu.az);
+  digitalWrite(cfg::PIN_LED, LOW);
+  lastLoopUs = micros();
 }
 
 void loop() {
-  digitalWrite(LED_PIN, !digitalRead(LED_PIN));
+  // ---- Wait for the next 4 ms tick so every loop has the same length ----
+  uint32_t now = micros();
+  if (now - lastLoopUs < cfg::LOOP_US) return;
+  float dt = (now - lastLoopUs) * 1e-6f;  // seconds since last loop (about 0.004)
+  lastLoopUs = now;
 
-  // Read 14 bytes starting at ACCEL_XOUT_H: accel XYZ, temp, gyro XYZ
-  Wire.beginTransmission(MPU_ADDR);
-  Wire.write(0x3B);
-  if (Wire.endTransmission(false) == 0 && Wire.requestFrom(MPU_ADDR, (uint8_t)14) == 14) {
-    int16_t raw[7];
-    for (int i = 0; i < 7; i++) raw[i] = (Wire.read() << 8) | Wire.read();
-    Serial.printf("accel x:%6d y:%6d z:%6d | gyro x:%6d y:%6d z:%6d\n",
-                  raw[0], raw[1], raw[2], raw[4], raw[5], raw[6]);
+  // ---- Sense ----
+  if (imu.read()) {
+    att.update(imu.ax, imu.ay, imu.az, imu.gx, imu.gy, imu.gz, dt, cfg::COMP_FILTER_ALPHA);
+  } else {
+    readErrors++;
   }
-  delay(250);
+
+  // (Later stages add here: read receiver -> PID -> mixer -> motors)
+
+  uint32_t workUs = micros() - now;
+  if (workUs > maxWorkUs) maxWorkUs = workUs;
+
+  // ---- Report 10 times a second (every 25 loops) ----
+  loopCount++;
+  if (loopCount % (cfg::LOOP_HZ / 10) == 0) {
+    Serial.printf("roll:%7.2f  pitch:%7.2f  yawRate:%7.2f  | loop max %4lu us  i2c errors %lu\n",
+                  att.roll, att.pitch, att.yawRate,
+                  (unsigned long)maxWorkUs, (unsigned long)readErrors);
+    maxWorkUs = 0;
+  }
+
+  // Heartbeat: LED toggles once a second while the loop is running
+  if (loopCount % cfg::LOOP_HZ == 0) digitalWrite(cfg::PIN_LED, !digitalRead(cfg::PIN_LED));
 }
