@@ -3,3 +3,5 @@
 *.SLDPRT binary
 *.SLDASM binary
 *.STEP binary
+*.SLDDRW binary
+*.PDF binary

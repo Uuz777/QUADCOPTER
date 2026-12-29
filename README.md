@@ -32,7 +32,7 @@ Full list with prices: [hardware/parts-list.md](hardware/parts-list.md)
 ## 3D model
 ![F450 SolidWorks assembly](hardware/cad/images/Assembly_Isometric.png)
 
-SolidWorks parts, assembly and STEP files: **[hardware/cad/](hardware/cad/)**
+SolidWorks parts, assembly, drawings and STEP files: **[hardware/cad/](hardware/cad/)**
 
 ## Wiring
 ![Wiring diagram](hardware/wiring-diagram.png)

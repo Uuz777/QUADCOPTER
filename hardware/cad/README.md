@@ -7,6 +7,27 @@ Open `F450_Drone_Assembly.SLDASM` in SolidWorks 2025. Front of the drone is +X (
 
 ![Top view](images/Assembly_Top.png)
 
+## Drawings
+
+One sheet per part, plus the full assembly with a parts list, as PDF and SolidWorks drawing files.
+
+| Sheet | Part number |
+|---|---|
+| [Full assembly](drawings/F450_Drone_Assembly.PDF) | F450-00 |
+| [Arm](drawings/Arm.PDF) | F450-01 |
+| [Top plate](drawings/Top_Plate.PDF) | F450-02 |
+| [Bottom plate](drawings/Bottom_Plate.PDF) | F450-03 |
+| [Motor](drawings/Motor_2212_920KV.PDF) | F450-04 |
+| [Propeller, CW](drawings/Prop_10x4.5_CW.PDF) | F450-05 |
+| [Propeller, CCW](drawings/Prop_10x4.5_CCW.PDF) | F450-06 |
+| [ESC](drawings/ESC_30A.PDF) | F450-07 |
+| [Battery](drawings/Battery_3S_2200mAh.PDF) | F450-08 |
+| [ESP32 board](drawings/ESP32_DevKit.PDF) | F450-09 |
+| [MPU6050 board](drawings/MPU6050_GY521.PDF) | F450-10 |
+| [Receiver](drawings/Receiver_FS-iA6B.PDF) | F450-11 |
+
+The sheets show the main dimensions only. Slots, the arm's truss pattern and some thicknesses are not dimensioned.
+
 ## 3D printing
 
 Only the arms (4), top plate and bottom plate are meant to be printed. Everything else is a bought part, modelled to check the fit.
