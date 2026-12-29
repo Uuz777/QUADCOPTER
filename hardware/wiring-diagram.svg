@@ -2,10 +2,10 @@
 <rect width="1500" height="1250" fill="#fff"/>
 <defs><clipPath id="bus"><rect x="251" y="406" width="1068" height="73"/></clipPath></defs>
 <text x="750" y="42" text-anchor="middle" font-size="28" font-weight="bold" fill="#222">QUADCOPTER wiring diagram</text>
-<text x="750" y="70" text-anchor="middle" font-size="16" fill="#555">F450 · ESP32 flight controller · 3S LiPo · not to scale</text>
+<text x="750" y="70" text-anchor="middle" font-size="16" fill="#555">ESP32 flight controller · 3S LiPo · not to scale</text>
 <rect x="250" y="405" width="1070" height="75" rx="8" fill="#fff8e1" stroke="#f9a825" stroke-width="2"/>
-<text x="335" y="505" text-anchor="start" font-size="13" fill="#8d6e00" font-weight="bold">F450 power board</text>
-<text x="335" y="522" text-anchor="start" font-size="11" fill="#8d6e00">(pads on bottom plate)</text>
+<text x="335" y="505" text-anchor="start" font-size="13" fill="#8d6e00" font-weight="bold">Power board (PDB-XT60)</text>
+<text x="335" y="522" text-anchor="start" font-size="11" fill="#8d6e00">(in the front of the body)</text>
 <path d="M280,430 L1300,430" fill="none" stroke="#d32f2f" stroke-width="6" stroke-linejoin="round"/>
 <path d="M280,460 L1300,460" fill="none" stroke="#222" stroke-width="6" stroke-linejoin="round"/>
 <text x="1310" y="435" text-anchor="start" font-size="18" fill="#d32f2f" font-weight="bold">+</text>

@@ -1,7 +1,7 @@
 # How and why the quadcopter flies
 
 The physics behind the build, with numbers for this drone:
-F450 frame, 4 × 2212 920KV motors, 10×4.5 props, 3S LiPo, about **935 g** all-up.
+3D printed body, 4 × 2212 920KV motors, 10×4.5 props, 3S LiPo, about **1,185 g** all-up.
 
 ---
 
@@ -39,17 +39,17 @@ $$T_1 + T_2 + T_3 + T_4 = m g$$
 
 | Quantity | Value |
 |---|---|
-| Mass $m$ | 0.935 kg |
-| Weight $mg$ | 9.17 N |
-| Thrust per motor at hover | 2.29 N (about **234 g**) |
-| Motor speed at hover | $\omega = \sqrt{2.29 / k_T} \approx 462$ rad/s ≈ **4,400 rpm** |
-| Hover thrust as % of max | **29%** |
-| Hover motor speed as % of max | **54%** (because $T \propto \omega^2$) |
+| Mass $m$ | 1.185 kg |
+| Weight $mg$ | 11.62 N |
+| Thrust per motor at hover | 2.91 N (about **296 g**) |
+| Motor speed at hover | $\omega = \sqrt{2.91 / k_T} \approx 521$ rad/s ≈ **5,000 rpm** |
+| Hover thrust as % of max | **37%** |
+| Hover motor speed as % of max | **61%** (because $T \propto \omega^2$) |
 
 More thrust than weight → it climbs. Less → it descends.
 
-**Thrust-to-weight ratio:** $4 \times 7.85 / 9.17 \approx$ **3.4**. Max upward acceleration
-$\approx (31.4 - 9.17)/0.935 \approx 24\ \text{m/s}^2$ (about 2.4 g).
+**Thrust-to-weight ratio:** $4 \times 7.85 / 11.62 \approx$ **2.7**. Max upward acceleration
+$\approx (31.4 - 11.62)/1.185 \approx 17\ \text{m/s}^2$ (about 1.7 g).
 
 ---
 
@@ -63,13 +63,13 @@ Speed up the motors on one side and slow the other side. The difference creates 
 **torque** that tilts the drone. For an X frame, each motor sits
 $d = L/\sqrt{2}$ from the roll and pitch axes, where $L$ is the arm length (center to motor):
 
-$$d = \frac{0.225}{\sqrt{2}} = 0.159\ \text{m}$$
+$$d = \frac{0.2275}{\sqrt{2}} = 0.161\ \text{m}$$
 
 $$\tau_{roll} = d \,\big[(T_3 + T_4) - (T_1 + T_2)\big]$$
 $$\tau_{pitch} = d \,\big[(T_2 + T_4) - (T_1 + T_3)\big]$$
 
 Example: left motors 10% above hover, right motors 10% below →
-$\tau_{roll} = 0.159 \times 4 \times 0.229 \approx 0.15$ N·m, plenty to tilt quickly.
+$\tau_{roll} = 0.161 \times 4 \times 0.291 \approx 0.19$ N·m, plenty to tilt quickly.
 
 Once tilted, the total thrust points partly sideways, so the drone **accelerates in
 the direction it leans**:
@@ -77,7 +77,7 @@ the direction it leans**:
 - vertical part: $T_{total} \cos\theta$ (must still equal $mg$ to hold height)
 - horizontal part: $T_{total} \sin\theta$ (pushes it forward/sideways)
 
-With 3.4:1 thrust-to-weight, it can lean up to $\cos^{-1}(1/3.4) \approx 73°$ and still hold height.
+With 2.7:1 thrust-to-weight, it can lean up to $\cos^{-1}(1/2.7) \approx 68°$ and still hold height.
 
 ### Yaw (spin left/right)
 
@@ -155,25 +155,25 @@ is to choose $\tau$ so the angle settles quickly at the target.
 Momentum theory gives the **ideal** power to hover with one prop of disc area
 $A = \pi r^2 = \pi (0.127)^2 = 0.0507\ \text{m}^2$:
 
-$$v_{induced} = \sqrt{\frac{T}{2 \rho A}} = \sqrt{\frac{2.29}{2 \times 1.225 \times 0.0507}} \approx 4.3\ \text{m/s}$$
-$$P_{ideal} = T \, v_{induced} \approx 9.9\ \text{W per motor}$$
+$$v_{induced} = \sqrt{\frac{T}{2 \rho A}} = \sqrt{\frac{2.91}{2 \times 1.225 \times 0.0507}} \approx 4.8\ \text{m/s}$$
+$$P_{ideal} = T \, v_{induced} \approx 14\ \text{W per motor}$$
 
 Real props and motors are less efficient (prop figure of merit ≈ 0.6, motor + ESC ≈ 0.75):
 
 | Quantity | Value |
 |---|---|
-| Real power per motor | ≈ 22 W |
-| Total (4 motors + electronics) | ≈ 90 W |
-| Current from battery at 11.1V | ≈ 8 A |
+| Real power per motor | ≈ 31 W |
+| Total (4 motors + electronics) | ≈ 127 W |
+| Current from battery at 11.1V | ≈ 11.5 A |
 | Usable battery (80% of 2200 mAh) | 1.76 Ah |
-| **Hover flight time** | **≈ 13 min** (expect 8–10 min with real flying) |
+| **Hover flight time** | **≈ 9 min** (expect 6–7 min with real flying) |
 
 ---
 
 ## Summary
 
 - **Why it flies:** props push air down, the air pushes the drone up ($T = k_T\omega^2$).
-- **How it hovers:** total thrust = weight (≈ 234 g per motor, ≈ 4,400 rpm).
+- **How it hovers:** total thrust = weight (≈ 296 g per motor, ≈ 5,000 rpm).
 - **How it moves:** speed differences between motors tilt it (roll/pitch) or twist it (yaw).
 - **Why it needs code:** it's unstable, so the ESP32 measures, compares, and corrects with PID
   hundreds of times per second.

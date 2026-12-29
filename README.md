@@ -1,6 +1,6 @@
 # QUADCOPTER 🛩️
 
-A quadcopter on an F450 frame, flown by a **custom ESP32 flight controller** that I'm writing from scratch.
+A quadcopter with a 3D printed body, flown by a **custom ESP32 flight controller** that I'm writing from scratch.
 
 > Status: 🚧 In progress (electronics bring-up)
 
@@ -15,13 +15,14 @@ A quadcopter on an F450 frame, flown by a **custom ESP32 flight controller** tha
 ## Hardware
 | Part | Model | Notes |
 |---|---|---|
-| Frame | F450 (450 mm) | Built-in power distribution board |
+| Body | 3D printed, 455 mm motor to motor | Own design, not printed or tested yet |
+| Power board | PDB-XT60 | Shares battery power to the ESCs |
 | Flight controller | ESP32 dev board | |
 | IMU | MPU6050 (I²C) | Gyro + accelerometer |
 | Motors | 2212 920KV (4×) | |
 | ESCs | 30A (4×) | |
 | Propellers | 10×4.5 (4×) | |
-| Battery | 3S LiPo, 2200–5000 mAh | |
+| Battery | 3S LiPo, 2200 mAh "shorty" | 75 × 34 × 26.5 mm |
 | Radio / receiver | TBD | |
 
 Full list with prices: [hardware/parts-list.md](hardware/parts-list.md)
@@ -30,7 +31,7 @@ Full list with prices: [hardware/parts-list.md](hardware/parts-list.md)
 ![Drone layout](hardware/drone-layout.svg)
 
 ## 3D model
-![F450 SolidWorks assembly](hardware/cad/images/Assembly_Isometric.png)
+![SolidWorks model of the quadcopter](hardware/cad/images/Assembly_Picture_view.png)
 
 SolidWorks parts, assembly, drawings and STEP files: **[hardware/cad/](hardware/cad/)**
 

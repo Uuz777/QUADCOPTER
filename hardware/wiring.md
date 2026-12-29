@@ -10,7 +10,7 @@ How every part of the QUADCOPTER connects. Check this before soldering anything.
 
 ```mermaid
 flowchart LR
-    BAT["3S LiPo 11.1V<br/>2200 mAh<br/>(XT60)"] -->|XT60| PDB["F450 power board<br/>(bottom plate)"]
+    BAT["3S LiPo 11.1V<br/>2200 mAh<br/>(XT60)"] -->|XT60| PDB["Power board<br/>(PDB-XT60, front of body)"]
 
     PDB -->|"+ / − 11.1V"| ESC1["ESC 1 (30A)"]
     PDB -->|"+ / − 11.1V"| ESC2["ESC 2 (30A)"]
@@ -38,13 +38,15 @@ flowchart LR
 
 | From | To | Notes |
 |---|---|---|
-| Battery XT60 | F450 power board | 11.1V nominal, 12.6V fully charged |
+| Battery XT60 | Power board (PDB-XT60) | 11.1V nominal, 12.6V fully charged |
 | Power board pads | ESC 1–4 red/black thick wires | Red to **+**, black to **−**. Double-check polarity before plugging in the battery |
 | ESC 1 BEC red wire (signal plug) | ESP32 **VIN** (5V) | Powers the ESP32, receiver, and MPU6050 |
 | ESC 2, 3, 4 BEC red wires | **Not connected** | Pull the red wire out of the plug or tape it back. Two BECs fighting can damage them |
 | ESP32 **VIN** (5V) | Receiver **+** | iA6B runs on 4–6.5V |
 | ESP32 **3V3** | MPU6050 **VCC** | |
 | All grounds | Common ground | ESC signal grounds, receiver, MPU6050, ESP32 GND |
+
+> The power board has its own 5V and 12V outputs. Leave them unconnected, because ESC 1 already supplies the 5V.
 
 > Never power the ESP32 from USB and the BEC at the same time when the battery is plugged in. For bench work over USB, unplug the ESC 1 red wire.
 
