@@ -15,3 +15,5 @@ desktop.ini
 *.elf
 *.o
 !.vscode/extensions.json
+# SolidWorks lock files
+~$*

@@ -29,6 +29,11 @@ Full list with prices: [hardware/parts-list.md](hardware/parts-list.md)
 ## Layout
 ![Drone layout](hardware/drone-layout.svg)
 
+## 3D model
+![F450 SolidWorks assembly](hardware/cad/images/Assembly_Isometric.png)
+
+SolidWorks parts, assembly and STEP files: **[hardware/cad/](hardware/cad/)**
+
 ## Wiring
 ![Wiring diagram](hardware/wiring-diagram.png)
 
@@ -55,7 +60,7 @@ Located in [`firmware/`](firmware/). Built with PlatformIO.
 ## Repo layout
 ```
 firmware/   ESP32 source code
-hardware/   parts list, wiring, schematics
+hardware/   parts list, wiring, schematics, 3D model
 docs/       build log, photos, notes
 ```
 
